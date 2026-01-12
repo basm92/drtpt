@@ -1,0 +1,74 @@
+\begin{table}
+\centering
+\resizebox{0.55\linewidth}{!}{
+\begin{talltblr}[         %% tabularray outer open
+caption={Estimates of the Returns to Politics\label{tab:robustness_dynamic_results_bandwidth}},
+note{}={Dynamic Regression Discontinuity (RD) estimates of the financial returns to serving additional terms in the Lower House. The dependent variable is log(1 + net wealth). 'ITT' (Intent-to-Treat) is the raw RD estimate at the $\tau$-th election. 'ATT' (Average Treatment Effect on the Treated) is the ceteris paribus effect of the τ-th term, correcting for future incumbency advantages (following \citep{cellini2010value}, assuming t*=5). Estimates are from a local linear RD with the optimal bandwidth selection,  conditional on party, decade, and district fixed effects. Standard errors for the ATT are calculated via the delta method. Significance levels: * p < 0.10, ** p < 0.05, *** p < 0.01.},
+]                     %% tabularray outer close
+{                     %% tabularray inner open
+colspec={Q[]Q[]Q[]Q[]Q[]Q[]},
+row{1}={}{halign=l, font=\fontsize{0.8em}{1.1em}\selectfont,},
+row{3,4,5,6,7,8,9,10,11,13,14,15,16,17,18,19,20,21,23,24,25,26,27,28,29,30,31,33,34,35,36,37,38,39,40,41,43,44,45,46,47,48,49,50,51}={}{halign=l, preto={\hspace{1em}}, font=\fontsize{0.8em}{1.1em}\selectfont,},
+cell{2,12,22,32,42}{1}={c=6,}{halign=l, font=\fontsize{0.8em}{1.1em}\selectfont,},
+cell{2,12,22,32,42}{2}={}{halign=l, font=\fontsize{0.8em}{1.1em}\selectfont,},
+cell{2,12,22,32,42}{3}={}{halign=l, font=\fontsize{0.8em}{1.1em}\selectfont,},
+cell{2,12,22,32,42}{4}={}{halign=l, font=\fontsize{0.8em}{1.1em}\selectfont,},
+cell{2,12,22,32,42}{5}={}{halign=l, font=\fontsize{0.8em}{1.1em}\selectfont,},
+cell{2,12,22,32,42}{6}={}{halign=l, font=\fontsize{0.8em}{1.1em}\selectfont,},
+}                     %% tabularray inner close
+\toprule
+Round $\tau$ & 1 & 2 & 3 & 4 & 5 \\ \midrule %% TinyTableHeader
+Panel A: Bandwidth 0.07 &  &  &  &  &  \\
+Coefficient (ATT) & 1.124*** & 2.235*** & -0.619 & 4.658*** & 0.734 \\
+SE (ATT) & (0.396) & (0.567) & (0.499) & (0.385) & (0.878) \\
+Coefficient (ITT) & 0.943** & 1.882*** & -0.506 & 4.683*** & 0.734 \\
+SE (ITT) & (0.391) & (0.564) & (0.496) & (0.384) & (0.878) \\
+Mean DV Treated & 11.863 & 11.766 & 11.860 & 12.115 & 12.579 \\
+Mean DV Control & 11.349 & 10.805 & 11.842 & 12.261 & 11.056 \\
+Effective N (Treated) & 53 & 45 & 20 & 15 & 16 \\
+Effective N (Control) & 82 & 30 & 25 & 17 & 5 \\
+Bandwidth & 0.070 & 0.070 & 0.070 & 0.070 & 0.070 \\
+Panel B: Bandwidth 0.15 &  &  &  &  &  \\
+Coefficient (ATT) & 0.608* & 1.496*** & -0.152 & -0.087 & -0.334 \\
+SE (ATT) & (0.337) & (0.463) & (0.448) & (0.347) & (0.530) \\
+Coefficient (ITT) & 0.793** & 1.505*** & -0.156 & -0.122 & -0.334 \\
+SE (ITT) & (0.331) & (0.459) & (0.446) & (0.343) & (0.530) \\
+Mean DV Treated & 11.863 & 11.766 & 11.860 & 12.115 & 12.579 \\
+Mean DV Control & 11.349 & 10.805 & 11.842 & 12.261 & 11.056 \\
+Effective N (Treated) & 80 & 82 & 48 & 39 & 34 \\
+Effective N (Control) & 157 & 47 & 37 & 31 & 14 \\
+Bandwidth & 0.150 & 0.150 & 0.150 & 0.150 & 0.150 \\
+Panel C: Bandwidth 0.20 &  &  &  &  &  \\
+Coefficient (ATT) & 0.665** & 1.477*** & -0.201 & 0.452 & 1.561* \\
+SE (ATT) & (0.336) & (0.396) & (0.406) & (0.337) & (0.452) \\
+Coefficient (ITT) & 0.663 & 1.304*** & -0.239 & 0.591 & 1.561* \\
+SE (ITT) & (0.331) & (0.392) & (0.404) & (0.335) & (0.452) \\
+Mean DV Treated & 11.863 & 11.766 & 11.860 & 12.115 & 12.579 \\
+Mean DV Control & 11.349 & 10.805 & 11.842 & 12.261 & 11.056 \\
+Effective N (Treated) & 98 & 98 & 61 & 60 & 45 \\
+Effective N (Control) & 189 & 61 & 41 & 33 & 16 \\
+Bandwidth & 0.200 & 0.200 & 0.200 & 0.200 & 0.200 \\
+Panel D: Bandwidth 0.30 &  &  &  &  &  \\
+Coefficient (ATT) & 0.876*** & 1.021*** & -0.445 & 0.760** & 1.246 \\
+SE (ATT) & (0.286) & (0.350) & (0.402) & (0.330) & (0.429) \\
+Coefficient (ITT) & 0.875* & 0.859** & -0.399 & 0.898 & 1.246 \\
+SE (ITT) & (0.281) & (0.346) & (0.400) & (0.327) & (0.429) \\
+Mean DV Treated & 11.863 & 11.766 & 11.860 & 12.115 & 12.579 \\
+Mean DV Control & 11.349 & 10.805 & 11.842 & 12.261 & 11.056 \\
+Effective N (Treated) & 126 & 127 & 85 & 80 & 61 \\
+Effective N (Control) & 231 & 69 & 47 & 37 & 16 \\
+Bandwidth & 0.300 & 0.300 & 0.300 & 0.300 & 0.300 \\
+Panel E: Bandwidth 0.35 &  &  &  &  &  \\
+Coefficient (ATT) & 0.937*** & 0.804** & -0.350 & -0.023 & 2.030** \\
+SE (ATT) & (0.268) & (0.334) & (0.402) & (0.305) & (0.379) \\
+Coefficient (ITT) & 0.927** & 0.641** & -0.403 & 0.221** & 2.030** \\
+SE (ITT) & (0.263) & (0.330) & (0.400) & (0.302) & (0.379) \\
+Mean DV Treated & 11.863 & 11.766 & 11.860 & 12.115 & 12.579 \\
+Mean DV Control & 11.349 & 10.805 & 11.842 & 12.261 & 11.056 \\
+Effective N (Treated) & 138 & 139 & 94 & 95 & 66 \\
+Effective N (Control) & 253 & 73 & 48 & 40 & 19 \\
+Bandwidth & 0.350 & 0.350 & 0.350 & 0.350 & 0.350 \\
+\bottomrule
+\end{talltblr}
+}
+\end{table}

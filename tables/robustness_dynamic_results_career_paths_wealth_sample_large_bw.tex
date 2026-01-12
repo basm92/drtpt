@@ -1,0 +1,60 @@
+\begin{table}
+\centering
+\resizebox{0.7\linewidth}{!}{
+\begin{talltblr}[         %% tabularray outer open
+caption={Estimates of the Returns to Politics\label{tab:robustness_dynamic_results_career_paths_wealth_sample_large_bw}},
+note{}={Dynamic Regression Discontinuity (RD) estimates of winning an election for the $\tau$-th term on four career path outcomes. Dependent Variables: entry into Provincial Politics (Panel A), entry into Law (Panel B), total lifetime years in the Lower House (Panel C), and total lifetime years in Other Politics (Panel D). 'ITT' is the raw RD estimate; 'ATT' is the ceteris paribus effect of the $\tau$-th term, correcting for future incumbency effects. Estimates are from a local linear RD (bandwidth = 0.10) with party and district fixed effects. 'Effective N' is the sample size within the bandwidth. Standard errors for ATT are calculated via the delta method. Significance levels: * p $<$ 0.10, ** p $<$ 0.05, *** p $<$ 0.01.},
+]                     %% tabularray outer close
+{                     %% tabularray inner open
+colspec={Q[]Q[]Q[]Q[]Q[]Q[]},
+column{2-6}={}{halign=l,},
+row{1}={}{halign=l,},
+cell{2,12,22,32}{1}={c=6,}{halign=l,},
+cell{3-11,13-21,23-31,33-41}{1}={}{halign=l, preto={\hspace{1.5em}},},
+}                     %% tabularray inner close
+\toprule
+Round $\tau$ & 1 & 2 & 3 & 4 & 5 \\ \midrule %% TinyTableHeader
+Panel A: Entry Provincial Politics &  &  &  &  &  \\
+Coefficient (ATT) & -0.325*** & -0.285*** & 0.381*** & -0.659*** & -0.268* \\
+SE (ATT) & (0.081) & (0.107) & (0.124) & (0.122) & (0.169) \\
+Coefficient (ITT) & -0.299** & -0.199 & 0.333*** & -0.684*** & -0.268* \\
+SE (ITT) & (0.079) & (0.105) & (0.123) & (0.121) & (0.169) \\
+Mean DV Treated & -0.190 & -0.158 & -0.103 & -0.318 & -0.412 \\
+Mean DV Control & 0.024 & -0.219 & -0.424 & -0.167 & 0.143 \\
+Effective N (Treated) & 191 & 175 & 108 & 100 & 75 \\
+Effective N (Control) & 434 & 99 & 72 & 49 & 27 \\
+Bandwidth & 0.200 & 0.200 & 0.200 & 0.200 & 0.200 \\
+Panel B: Entry Law  &  &  &  &  &  \\
+Coefficient (ATT) & 0.214*** & -0.094 & 0.177 & 0.103 & -0.039 \\
+SE (ATT) & (0.060) & (0.098) & (0.113) & (0.128) & (0.196) \\
+Coefficient (ITT) & 0.191* & -0.080 & 0.188 & 0.100 & -0.039 \\
+SE (ITT) & (0.056) & (0.096) & (0.112) & (0.127) & (0.196) \\
+Mean DV Treated & -0.310 & -0.439 & -0.414 & -0.409 & -0.529 \\
+Mean DV Control & -0.210 & -0.375 & -0.424 & -0.500 & -0.429 \\
+Effective N (Treated) & 191 & 175 & 108 & 100 & 75 \\
+Effective N (Control) & 434 & 99 & 72 & 49 & 27 \\
+Bandwidth & 0.200 & 0.200 & 0.200 & 0.200 & 0.200 \\
+Panel C: Duration Lower House &  &  &  &  &  \\
+Coefficient (ATT) & 3.483*** & 0.454*** & 0.266* & 0.387*** & 0.335*** \\
+SE (ATT) & (0.386) & (0.174) & (0.140) & (0.148) & (0.126) \\
+Coefficient (ITT) & 3.555*** & 0.503*** & 0.341*** & 0.444 & 0.335*** \\
+SE (ITT) & (0.384) & (0.172) & (0.137) & (0.146) & (0.126) \\
+Mean DV Treated & 7.139 & 7.966 & 8.329 & 8.391 & 8.535 \\
+Mean DV Control & 3.687 & 7.372 & 7.806 & 8.293 & 8.259 \\
+Effective N (Treated) & 191 & 175 & 108 & 100 & 75 \\
+Effective N (Control) & 434 & 99 & 72 & 49 & 27 \\
+Bandwidth & 0.200 & 0.200 & 0.200 & 0.200 & 0.200 \\
+Panel D: Duration Any Other Politics &  &  &  &  &  \\
+Coefficient (ATT) & -1.304** & -0.902 & 1.606* & 1.257 & -1.624 \\
+SE (ATT) & (0.529) & (0.756) & (0.835) & (1.083) & (1.386) \\
+Coefficient (ITT) & -1.456** & -0.685 & 1.796** & 1.109 & -1.624 \\
+SE (ITT) & (0.508) & (0.742) & (0.826) & (1.075) & (1.386) \\
+Mean DV Treated & 3.552 & 3.470 & 3.673 & 3.448 & 2.225 \\
+Mean DV Control & 2.787 & 3.312 & 2.443 & 4.173 & 7.163 \\
+Effective N (Treated) & 191 & 175 & 108 & 100 & 75 \\
+Effective N (Control) & 434 & 99 & 72 & 49 & 27 \\
+Bandwidth & 0.200 & 0.200 & 0.200 & 0.200 & 0.200 \\
+\bottomrule
+\end{talltblr}
+}
+\end{table}

@@ -1,0 +1,54 @@
+\begin{table}
+\centering
+\resizebox{0.7\linewidth}{!}{
+\begin{talltblr}[         %% tabularray outer open
+caption={Comparison of Candidate Characteristics: Incumbent vs. Non-Incumbent Party\label{tab:characteristics_incumbency_comparison}},
+note{}={The Table reports the results of a linear regression model estimating the conditional mean difference between Non-Incumbent Parties and Incumbent Parties. The sample is restricted to elections with a margin of less than 0.1. Significance levels: * p$<$0.1, ** p$<$0.05, *** p$<$0.01.},
+]                     %% tabularray outer close
+{                     %% tabularray inner open
+width={0.85\linewidth},
+colspec={X[0.4]X[0.15]X[0.15]X[0.15]},
+column{2-3}={}{halign=l,},
+row{1}={}{halign=l,},
+cell{2-33}{4}={}{halign=l, halign=r,},
+cell{2,13,18,26}{1}={c=4,}{halign=l,},
+cell{3-12,14-17,19-25,27-33}{1}={}{halign=l, preto={\hspace{2em}},},
+}                     %% tabularray inner close
+\toprule
+Variable & Non-Incumbent & Incumbent & p-value \\ \midrule %% TinyTableHeader
+Personal Characteristics &  &  &  \\
+Party: Liberal & 0.34 & 0.54 & 0.000*** \\
+Party: Protestant & 0.27 & 0.40 & 0.000*** \\
+Party: Catholic & 0.07 & 0.06 & 0.482 \\
+Party: Socialist & 0.07 & 0.00 & 0.000*** \\
+Year of Birth Candidate & 1832.67 & 1830.83 & 0.088* \\
+Dummy Upper House Before & 0.04 & 0.04 & 0.452 \\
+Provincial Politics Before & 0.25 & 0.35 & 0.000*** \\
+Local Politics Before & 0.13 & 0.17 & 0.062* \\
+Dummy Law Before & 0.38 & 0.51 & 0.000*** \\
+Dummy Business Before & 0.02 & 0.03 & 0.145 \\
+Election Characteristics &  &  &  \\
+Election Year & 1882.69 & 1880.80 & 0.034** \\
+Log(Turnout) & 7.83 & 7.80 & 0.383 \\
+Log (Electoral Threshold) & 7.32 & 7.24 & 0.020** \\
+Log(Electorate Size) & 8.35 & 8.28 & 0.035** \\
+District Characteristics &  &  &  \\
+District Population & 11.61 & 11.69 & 0.050* \\
+\% Labor Force Industry District & 0.40 & 0.40 & 0.358 \\
+\% Labor Force Agriculture District & 0.15 & 0.14 & 0.031** \\
+\% Labor Force Services District & 0.45 & 0.47 & 0.080* \\
+\% Paying Wealth Tax District & 7.15 & 7.02 & 0.134 \\
+Income Tax Share District & 8.18 & 8.10 & 0.155 \\
+\% Catholic District & 0.30 & 0.31 & 0.625 \\
+Birthplace Characteristics &  &  &  \\
+\% Protestant District & 0.64 & 0.64 & 0.631 \\
+\% Labor Force Industry Birth Place & 0.35 & 0.36 & 0.393 \\
+\% Labor Force Agriculture Birth Place & 0.07 & 0.07 & 0.936 \\
+\% Labor Force Services Birth Place & 0.57 & 0.57 & 0.641 \\
+\% Catholic Birth Place & 0.38 & 0.39 & 0.532 \\
+\% Protestant Birth Place & 0.60 & 0.60 & 0.626 \\
+Distance to The Hague - BP & 74.13 & 73.03 & 0.719 \\
+\bottomrule
+\end{talltblr}
+}
+\end{table}

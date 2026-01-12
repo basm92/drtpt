@@ -1,0 +1,26 @@
+\begin{table}
+\centering
+\begin{talltblr}[         %% tabularray outer open
+caption={Estimates of the Returns to Politics\label{tab:robustness_dynamic_results_t_star_7}},
+note{}={Table showing coefficient estimates of the \{1, \dots, $t^*$\}'th period of political activity on Personal Wealth under $t^{*}=7$. All the ATT coefficients are derived and recursively computed from ITT coefficients, which are in turn estimated using the methodology in \citep{cattaneo2019practical}. Standard errors for the ATT estimates are derived using the delta method.The estimates are conditional on party, decade and district fixed effects. *: p $<$ 0.10, **: p $<$ 0.05, ***: p $<$ 0.01.},
+]                     %% tabularray outer close
+{                     %% tabularray inner open
+colspec={Q[]Q[]Q[]Q[]Q[]Q[]Q[]Q[]},
+column{1-8}={}{halign=l,},
+hline{6}={1-8}{solid, black, 0.05em},
+}                     %% tabularray inner close
+\toprule
+Round $\tau$ & 1 & 2 & 3 & 4 & 5 & 6 & 7 \\ \midrule %% TinyTableHeader
+Coefficient (ATT) & 0.962** & 1.523** & 0.239 & -0.243 & 0.136 & -2.253 & -3.029* \\
+SE (ATT) & (0.427) & (0.593) & (0.498) & (0.537) & (0.880) & (3.062) & (1.090) \\
+Coefficient (ITT) & 1.327** & 1.438** & -0.024 & -0.627 & -0.777 & -3.004 & -3.029* \\
+SE (ITT) & (0.392) & (0.565) & (0.441) & (0.330) & (0.428) & (3.050) & (1.090) \\
+Mean DV Treated & 11.863 & 11.766 & 11.860 & 12.115 & 12.579 & 12.503 & 11.369 \\
+Mean DV Control & 11.349 & 10.805 & 11.842 & 12.261 & 11.056 & 13.045 & 11.996 \\
+Effective N (Treated) & 68 & 59 & 31 & 29 & 23 & 14 & 15 \\
+Effective N (Control) & 117 & 38 & 33 & 26 & 12 & 7 & 7 \\
+Bandwidth & 0.100 & 0.100 & 0.100 & 0.100 & 0.100 & 0.100 & 0.100 \\
+FE & Yes & Yes & Yes & Yes & Yes & Yes & Yes \\
+\bottomrule
+\end{talltblr}
+\end{table}

@@ -1,0 +1,54 @@
+\begin{table}
+\centering
+\resizebox{0.7\linewidth}{!}{
+\begin{talltblr}[         %% tabularray outer open
+caption={Comparison of Candidate Characteristics: Full Sample vs. Wealth Subsample\label{tab:characteristics_career_vs_wealth_comparison}},
+note{}={The Table reports the results of a linear regression model estimating the conditional mean difference between the Full Sample and the Wealth Available subsample for a host of characteristics. The reported numbers are the mean for each variable in each respective sample. Significance levels: * p$<$0.1, ** p$<$0.05, *** p$<$0.01.},
+]                     %% tabularray outer close
+{                     %% tabularray inner open
+width={0.85\linewidth},
+colspec={X[0.4]X[0.15]X[0.15]X[0.15]},
+column{2-3}={}{halign=l, font=\fontsize{0.8em}{1.1em}\selectfont,},
+row{1}={}{halign=l, font=\fontsize{0.8em}{1.1em}\selectfont,},
+cell{2-33}{4}={}{halign=l, halign=r, font=\fontsize{0.8em}{1.1em}\selectfont,},
+cell{2,13,18,26}{1}={c=4,}{halign=l, font=\fontsize{0.8em}{1.1em}\selectfont,},
+cell{3-12,14-17,19-25,27-33}{1}={}{halign=l, preto={\hspace{1.5em}}, font=\fontsize{0.8em}{1.1em}\selectfont,},
+}                     %% tabularray inner close
+\toprule
+Variable & Full Sample & Wealth Subsample & p-value \\ \midrule %% TinyTableHeader
+Personal Characteristics &  &  &  \\
+Party: Liberal & 0.42 & 0.52 & 0.000*** \\
+Party: Protestant & 0.32 & 0.27 & 0.008** \\
+Party: Catholic & 0.07 & 0.07 & 0.709 \\
+Party: Socialist & 0.04 & 0.03 & 0.100* \\
+Year of Birth Candidate & 1831.85 & 1832.90 & 0.171 \\
+Dummy Upper House Before & 0.04 & 0.03 & 0.162 \\
+Provincial Politics Before & 0.29 & 0.32 & 0.111 \\
+Local Politics Before & 0.15 & 0.18 & 0.039** \\
+Dummy Law Before & 0.43 & 0.48 & 0.014** \\
+Dummy Business Before & 0.02 & 0.01 & 0.275 \\
+Election Characteristics &  &  &  \\
+Election Year & 1881.93 & 1882.71 & 0.242 \\
+Log(Turnout) & 7.82 & 7.86 & 0.090* \\
+Log (Electoral Threshold) & 7.29 & 7.28 & 0.671 \\
+Log(Electorate Size) & 8.32 & 8.31 & 0.711 \\
+District Characteristics &  &  &  \\
+District Population & 11.64 & 11.66 & 0.548 \\
+\% Labor Force Industry District & 0.40 & 0.40 & 0.683 \\
+\% Labor Force Agriculture District & 0.14 & 0.14 & 0.127 \\
+\% Labor Force Services District & 0.46 & 0.47 & 0.261 \\
+\% Paying Wealth Tax District & 7.10 & 7.10 & 0.974 \\
+Income Tax Share District & 8.15 & 8.15 & 0.875 \\
+\% Catholic District & 0.30 & 0.31 & 0.812 \\
+Birthplace Characteristics &  &  &  \\
+\% Protestant District & 0.64 & 0.64 & 0.644 \\
+\% Labor Force Industry Birth Place & 0.36 & 0.35 & 0.684 \\
+\% Labor Force Agriculture Birth Place & 0.07 & 0.06 & 0.034** \\
+\% Labor Force Services Birth Place & 0.57 & 0.58 & 0.138 \\
+\% Catholic Birth Place & 0.38 & 0.36 & 0.176 \\
+\% Protestant Birth Place & 0.60 & 0.62 & 0.174 \\
+Distance to The Hague - BP & 73.63 & 70.60 & 0.225 \\
+\bottomrule
+\end{talltblr}
+}
+\end{table}

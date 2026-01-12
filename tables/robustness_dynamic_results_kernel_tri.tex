@@ -1,0 +1,28 @@
+\begin{table}
+\centering
+\resizebox{0.75\linewidth}{!}{
+\begin{talltblr}[         %% tabularray outer open
+caption={Estimates of the Returns to Politics\label{tab:robustness_dynamic_results_kernel_tri}},
+note{}={Dynamic Regression Discontinuity (RD) estimates of the financial returns to serving additional terms in the Lower House. The dependent variable is log(1 + net wealth). 'ITT' (Intent-to-Treat) is the raw RD estimate at the $\tau$-th election. 'ATT' (Average Treatment Effect on the Treated) is the ceteris paribus effect of the $\tau$-th term, correcting for future incumbency advantages (following \citep{cellini2010value}, assuming t*=5). Estimates are from a local linear RD with the a bandwidth of 0.10 and a triangular or Epanechnikov kernel,   conditional on party, decade, and district fixed effects. Standard errors for the ATT are calculated via the delta method. Significance levels: * p $<$ 0.10, ** p $<$ 0.05, *** p $<$ 0.01.},
+]                     %% tabularray outer close
+{                     %% tabularray inner open
+colspec={Q[]Q[]Q[]Q[]Q[]Q[]},
+column{1-6}={}{halign=l,},
+hline{6}={1-6}{solid, black, 0.05em},
+}                     %% tabularray inner close
+\toprule
+Round $\tau$ & 1 & 2 & 3 & 4 & 5 \\ \midrule %% TinyTableHeader
+Coefficient (ATT) & 1.005*** & 2.091*** & -0.349 & 0.995*** & -0.676 \\
+SE (ATT) & (0.342) & (0.520) & (0.369) & (0.180) & (0.233) \\
+Coefficient (ITT) & 1.174*** & 2.077*** & -0.237 & 0.933*** & -0.676 \\
+SE (ITT) & (0.338) & (0.518) & (0.369) & (0.179) & (0.233) \\
+Mean DV Treated & 11.863 & 11.766 & 11.860 & 12.115 & 12.579 \\
+Mean DV Control & 11.349 & 10.805 & 11.842 & 12.261 & 11.056 \\
+Effective N (Treated) & 68 & 59 & 31 & 29 & 23 \\
+Effective N (Control) & 117 & 38 & 33 & 26 & 12 \\
+Bandwidth & 0.100 & 0.100 & 0.100 & 0.100 & 0.100 \\
+FE & Yes & Yes & Yes & Yes & Yes \\
+\bottomrule
+\end{talltblr}
+}
+\end{table}

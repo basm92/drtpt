@@ -1,0 +1,58 @@
+\begin{table}
+\centering
+\resizebox{0.6\linewidth}{!}{
+\begin{talltblr}[         %% tabularray outer open
+caption={Candidate Characteristics by Election Round\label{tab:rounds_balance}},
+note{}={The Table contains means and standard deviations (between brackets) for various candidate characteristics, separated by election round. The last column shows the p-value of an F-test for a statistical difference in means. Significance levels: *: p $<$ 0.1, **: p $<$ 0.05, ***: p $<$ 0.01.},
+]                     %% tabularray outer close
+{                     %% tabularray inner open
+width={1\linewidth},
+colspec={X[0.345454545454545]X[0.109090909090909]X[0.109090909090909]X[0.109090909090909]X[0.109090909090909]X[0.109090909090909]X[0.109090909090909]},
+row{1}={}{halign=l, font=\fontsize{0.8em}{1.1em}\selectfont,},
+cell{2-33}{2}={}{halign=l, halign=r, font=\fontsize{0.8em}{1.1em}\selectfont,},
+cell{2-33}{3}={}{halign=l, halign=r, font=\fontsize{0.8em}{1.1em}\selectfont,},
+cell{2-33}{4}={}{halign=l, halign=r, font=\fontsize{0.8em}{1.1em}\selectfont,},
+cell{2-33}{5}={}{halign=l, halign=r, font=\fontsize{0.8em}{1.1em}\selectfont,},
+cell{2-33}{6}={}{halign=l, halign=r, font=\fontsize{0.8em}{1.1em}\selectfont,},
+cell{2-33}{7}={}{halign=l, halign=r, font=\fontsize{0.8em}{1.1em}\selectfont,},
+cell{2,13,18,27}{1}={c=7,}{halign=l, font=\fontsize{0.8em}{1.1em}\selectfont,},
+cell{3-12,14-17,19-26,28-33}{1}={}{halign=l, preto={\hspace{1.5em}}, font=\fontsize{0.8em}{1.1em}\selectfont,},
+}                     %% tabularray inner close
+\toprule
+Variable/Round & 1 & 2 & 3 & 4 & 5 & $p$-val. \\ \midrule %% TinyTableHeader
+Panel A: Personal Characteristics &  &  &  &  &  &  \\
+Party: Liberal & 0.320 (0.467) & 0.482 (0.501) & 0.581 (0.496) & 0.610 (0.491) & 0.661 (0.477) & 0.000*** \\
+Party: Protestant & 0.194 (0.396) & 0.348 (0.478) & 0.371 (0.486) & 0.341 (0.477) & 0.271 (0.448) & 0.000*** \\
+Party: Catholic & 0.082 (0.275) & 0.098 (0.298) & 0.029 (0.167) & 0.049 (0.217) & 0.068 (0.254) & 0.222 \\
+Party: Socialist & 0.046 (0.211) & 0.061 (0.240) & 0.019 (0.137) & 0.000 (0.000) & 0.000 (0.000) & 0.041** \\
+Year of Birth Candidate & 1835.508 (22.878) & 1834.226 (19.626) & 1830.752 (18.676) & 1830.720 (16.722) & 1827.864 (16.598) & 0.030** \\
+Dummy Upper House Before & 0.008 (0.090) & 0.024 (0.155) & 0.000 (0.000) & 0.024 (0.155) & 0.068 (0.254) & 0.008*** \\
+Provincial Politics Before & 0.216 (0.412) & 0.335 (0.474) & 0.390 (0.490) & 0.476 (0.502) & 0.390 (0.492) & 0.000*** \\
+Local Politics Before & 0.115 (0.319) & 0.159 (0.366) & 0.219 (0.416) & 0.195 (0.399) & 0.169 (0.378) & 0.059* \\
+Dummy Law Before & 0.268 (0.443) & 0.439 (0.498) & 0.457 (0.501) & 0.561 (0.499) & 0.559 (0.501) & 0.000*** \\
+Dummy Business Before & 0.016 (0.127) & 0.030 (0.172) & 0.029 (0.167) & 0.024 (0.155) & 0.017 (0.130) & 0.845 \\
+Panel B: Electoral Characteristics &  &  &  &  &  &  \\
+Election Year & 1882.833 (18.887) & 1882.427 (18.107) & 1880.305 (15.666) & 1880.939 (16.697) & 1880.695 (13.465) & 0.645 \\
+Log(Turnout) & 7.744 (0.704) & 7.817 (0.456) & 7.787 (0.543) & 7.841 (0.574) & 7.827 (0.576) & 0.667 \\
+Log (Electoral Threshold) & 7.279 (0.763) & 7.328 (0.593) & 7.205 (0.608) & 7.284 (0.629) & 7.197 (0.620) & 0.581 \\
+Log(Electorate Size) & 8.293 (0.747) & 8.352 (0.557) & 8.282 (0.576) & 8.290 (0.623) & 8.310 (0.658) & 0.892 \\
+Panel C: District Characteristics &  &  &  &  &  &  \\
+District Population & 11.588 (0.772) & 11.650 (0.752) & 11.685 (0.737) & 11.698 (0.763) & 11.799 (0.722) & 0.268 \\
+\% Labor Force Industry District & 0.402 (0.097) & 0.402 (0.094) & 0.387 (0.090) & 0.401 (0.098) & 0.388 (0.088) & 0.537 \\
+\% Labor Force Agriculture District & 0.146 (0.129) & 0.149 (0.127) & 0.137 (0.126) & 0.134 (0.117) & 0.133 (0.121) & 0.810 \\
+\% Labor Force Services District & 0.452 (0.205) & 0.449 (0.202) & 0.477 (0.206) & 0.465 (0.199) & 0.479 (0.197) & 0.688 \\
+\% Paying Wealth Tax District & 7.031 (1.658) & 7.127 (1.646) & 7.055 (1.749) & 7.192 (1.774) & 7.045 (1.751) & 0.933 \\
+Income Tax Share District & 8.075 (1.076) & 8.186 (1.110) & 8.095 (1.095) & 8.211 (1.179) & 8.179 (1.189) & 0.741 \\
+\% Catholic District & 0.323 (0.213) & 0.312 (0.193) & 0.297 (0.179) & 0.287 (0.185) & 0.316 (0.211) & 0.546 \\
+\% Protestant District & 0.617 (0.193) & 0.628 (0.175) & 0.655 (0.168) & 0.664 (0.168) & 0.643 (0.196) & 0.147 \\
+Panel D: Birthplace Characteristics &  &  &  &  &  &  \\
+\% Labor Force Industry Birth Place & 0.360 (0.085) & 0.357 (0.088) & 0.354 (0.091) & 0.368 (0.098) & 0.350 (0.070) & 0.835 \\
+\% Labor Force Agriculture Birth Place & 0.074 (0.098) & 0.064 (0.090) & 0.062 (0.107) & 0.062 (0.100) & 0.086 (0.129) & 0.664 \\
+\% Labor Force Services Birth Place & 0.566 (0.162) & 0.579 (0.155) & 0.584 (0.177) & 0.570 (0.169) & 0.564 (0.190) & 0.928 \\
+\% Catholic Birth Place & 0.381 (0.256) & 0.387 (0.252) & 0.353 (0.227) & 0.365 (0.235) & 0.390 (0.233) & 0.844 \\
+\% Protestant Birth Place & 0.598 (0.245) & 0.594 (0.241) & 0.628 (0.219) & 0.608 (0.221) & 0.589 (0.225) & 0.844 \\
+Distance to The Hague - BP & 80.153 (55.030) & 75.087 (52.853) & 70.454 (52.926) & 70.910 (55.287) & 78.611 (48.121) & 0.540 \\
+\bottomrule
+\end{talltblr}
+}
+\end{table}

@@ -1,0 +1,28 @@
+\begin{table}[h]
+\centering
+\resizebox{0.95\linewidth}{!}{
+\begin{talltblr}[         %% tabularray outer open
+caption={Covariate Balance - First Round\label{tab:covariate_balance_career_0}},
+note{}={The table contains means for various sets of variables conditioned on the absolute margin being lower than 0.2 (left panel) and lower than 0.05 (right panel). The sample is candidates who have never been elected so far. The first two columns represent the means for subsequent politicians and non-politicians respectively, and the third column shows the p-value of a Welch two-sample t-test. The last column shows the local non-parametric RD estimate, estimated by the procedure in \cite{cattaneo2019practical}. Standard errors clustered at the district-level are shown between brackets. Significance is indicated by *: p $\leq$ 0.1, **: p $\leq$ 0.05, ***: p $\leq$ 0.01.},
+]                     %% tabularray outer close
+{                     %% tabularray inner open
+colspec={Q[]Q[]Q[]Q[]Q[]Q[]Q[]Q[]},
+column{1,3-4,6-8}={}{halign=l,},
+row{2,3,4,5,6,7,8,9}={}{halign=l,},
+cell{1}{2}={c=3,}{halign=l, halign=c,},
+cell{1}{5}={c=4,}{halign=l, halign=c,},
+}                     %% tabularray inner close
+\toprule
+& Margin Within 0.2 &  &  & Margin Within 0.05 &  &  &  \\ \cmidrule[lr]{2-4}\cmidrule[lr]{5-8}
+Variable & Mean (Treated) & Mean (Control) & p-val. & Mean (Treated) & Mean (Control) & p-val. & RD Estimate \\ \midrule %% TinyTableHeader
+Dummy Minister Before & 0.05 & 0.05 & 0.918 & 0.03 & 0.09 & 0.740 & 0.098 (0.049) \\
+Dummy Mayor Before & 0.11 & 0.03 & 0.019** & 0.07 & 0.07 & 0.514 & 0.098 (0.052) \\
+Dummy Alderman Before & 0.06 & 0.03 & 0.259 & 0.07 & 0.04 & 0.506 & 0.015 (0.040) \\
+Dummy Deputy Before & 0.04 & 0.01 & 0.313 & 0.07 & 0.00 & 0.153 & 0.018 (0.029)* \\
+Dummy Law Before & 0.13 & 0.22 & 0.103 & 0.02 & 0.28 & 0.028** & -0.240 (0.071) \\
+Dummy Business Before & 0.01 & 0.02 & 0.708 & 0.03 & 0.01 & 0.738 & -0.002 (0.022) \\
+Dummy Municipal Rep. Before & 0.13 & 0.14 & 0.849 & 0.03 & 0.22 & 0.284 & -0.071 (0.073) \\
+\bottomrule
+\end{talltblr}
+}
+\end{table}

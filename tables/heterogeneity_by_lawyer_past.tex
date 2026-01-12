@@ -1,0 +1,38 @@
+\begin{table}
+\centering
+\begin{talltblr}[         %% tabularray outer open
+caption={Heterogeneity in Provincial Career Path by Lawyer Status\label{tab:heterogeneity_by_lawyer_past}},
+note{}={Dynamic Regression Discontinuity (RD) estimates of the effect on a provincial politics career path of serving additional terms in the Lower House. The dependent variable is entry into Provincial Politics. 'ITT' (Intent-to-Treat) is the raw RD estimate at the $\tau$-th election. 'ATT' (Average Treatment Effect on the Treated) is the ceteris paribus effect of the $\tau$-th term, correcting for future incumbency advantages (following \citep{cellini2010value}, assuming t*=4). Estimates are from a local linear RD with a fixed bandwidth of 0.10,  conditional on party, decade, and district fixed effects. Standard errors for the ATT are calculated via the delta method. Significance levels: * p $<$ 0.10, ** p $<$ 0.05, *** p $<$ 0.01.},
+]                     %% tabularray outer close
+{                     %% tabularray inner open
+colspec={Q[]Q[]Q[]Q[]Q[]},
+column{2-5}={}{halign=l,},
+row{1}={}{halign=l,},
+cell{2,12}{1}={c=5,}{halign=l,},
+cell{3-11,13-21}{1}={}{halign=l, preto={\hspace{1.5em}},},
+}                     %% tabularray inner close
+\toprule
+Round $\tau$ & 1 & 2 & 3 & 4 \\ \midrule %% TinyTableHeader
+Panel A: No Lawyer Past &  &  &  &  \\
+Coefficient (ATT) & -0.087 & 0.040 & 0.791*** & 1.251*** \\
+SE (ATT) & (0.132) & (0.157) & (0.222) & (0.188) \\
+Coefficient (ITT) & -0.230 & -0.068* & 0.839*** & 1.251*** \\
+SE (ITT) & (0.129) & (0.155) & (0.222) & (0.188) \\
+Mean DV Treated & -0.125 & -0.062 & -0.067 & -0.250 \\
+Mean DV Control & 0.032 & -0.263 & -0.444 & 0.167 \\
+Effective N (Treated) & 87 & 61 & 32 & 25 \\
+Effective N (Control) & 185 & 37 & 30 & 16 \\
+Bandwidth & 0.100 & 0.100 & 0.100 & 0.100 \\
+Panel B: Lawyer Past &  &  &  &  \\
+Coefficient (ATT) & -0.834*** & 0.017 & 0.765*** & -0.139 \\
+SE (ATT) & (0.140) & (0.178) & (0.235) & (0.158) \\
+Coefficient (ITT) & -0.848*** & 0.055 & 0.759*** & -0.139 \\
+SE (ITT) & (0.139) & (0.178) & (0.234) & (0.158) \\
+Mean DV Treated & -0.333 & -0.280 & -0.143 & -0.500 \\
+Mean DV Control & 0.000 & -0.154 & -0.400 & -0.500 \\
+Effective N (Treated) & 39 & 43 & 22 & 26 \\
+Effective N (Control) & 55 & 23 & 22 & 16 \\
+Bandwidth & 0.100 & 0.100 & 0.100 & 0.100 \\
+\bottomrule
+\end{talltblr}
+\end{table}

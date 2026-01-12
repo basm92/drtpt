@@ -1,0 +1,38 @@
+\begin{table}
+\centering
+\begin{talltblr}[         %% tabularray outer open
+caption={Heterogeneity by District\label{tab:heterogeneity_by_district}},
+note{}={Dynamic Regression Discontinuity (RD) estimates of the financial returns to serving additional terms in the Lower House. The analysis is split up between major and commercial hubs, based on the regional dispersion of judicial salaries. The dependent variable is Personal Wealth. 'ITT' (Intent-to-Treat) is the raw RD estimate at the $\tau$-th election. 'ATT' (Average Treatment Effect on the Treated) is the ceteris paribus effect of the $\tau$-th term, correcting for future incumbency advantages (following \citep{cellini2010value}, assuming t*=4). Estimates are from a local linear RD with a fixed bandwidth of 0.10,  conditional on party, decade, and district fixed effects. Standard errors for the ATT are calculated via the delta method. Significance levels: * p $<$ 0.10, ** p $<$ 0.05, *** p $<$ 0.01.},
+]                     %% tabularray outer close
+{                     %% tabularray inner open
+colspec={Q[]Q[]Q[]Q[]Q[]},
+column{2-5}={}{halign=l,},
+row{1}={}{halign=l,},
+cell{2,12}{1}={c=5,}{halign=l,},
+cell{3-11,13-21}{1}={}{halign=l, preto={\hspace{1.5em}},},
+}                     %% tabularray inner close
+\toprule
+Round $\tau$ & 1 & 2 & 3 & 4 \\ \midrule %% TinyTableHeader
+Panel A: Major Commercial Hub Districts &  &  &  &  \\
+Coefficient (ATT) & 1.744** & 1.712 & -0.011 & -0.091 \\
+SE (ATT) & (0.840) & (1.137) & (0.662) & (0.285) \\
+Coefficient (ITT) & 1.656 & 1.706 & -0.007 & -0.091 \\
+SE (ITT) & (0.837) & (1.137) & (0.662) & (0.285) \\
+Mean DV Treated & 12.431 & 11.664 & 12.379 & 12.627 \\
+Mean DV Control & 11.363 & 11.070 & 11.951 & 12.644 \\
+Effective N (Treated) & 21 & 23 & 18 & 14 \\
+Effective N (Control) & 49 & 16 & 11 & 11 \\
+Bandwidth & 0.150 & 0.150 & 0.150 & 0.150 \\
+Panel B: All Other Districts &  &  &  &  \\
+Coefficient (ATT) & -0.194 & 1.035 & 0.330 & -0.339 \\
+SE (ATT) & (0.536) & (0.662) & (0.778) & (0.591) \\
+Coefficient (ITT) & -0.003 & 1.104** & 0.275 & -0.339 \\
+SE (ITT) & (0.520) & (0.649) & (0.772) & (0.591) \\
+Mean DV Treated & 11.734 & 11.751 & 11.713 & 12.089 \\
+Mean DV Control & 11.310 & 10.609 & 11.997 & 12.392 \\
+Effective N (Treated) & 59 & 61 & 30 & 26 \\
+Effective N (Control) & 110 & 36 & 27 & 20 \\
+Bandwidth & 0.150 & 0.150 & 0.150 & 0.150 \\
+\bottomrule
+\end{talltblr}
+\end{table}

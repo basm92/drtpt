@@ -1,0 +1,57 @@
+\begin{table}[h]
+\centering
+\resizebox{0.95\linewidth}{!}{
+\begin{talltblr}[         %% tabularray outer open
+caption={Covariate Balance - Second Round\label{tab:covariate_balance_1}},
+note{}={The table contains means for various sets of variables conditioned on the absolute margin being lower than 0.2 (left panel) and lower than 0.05 (right panel). The sample is candidates who have been elected once so far. The first two columns represent the means for subsequent politicians and non-politicians respectively, and the third column shows the p-value of a Welch two-sample t-test. The last column shows the local non-parametric RD estimate, estimated by the procedure in \cite{cattaneo2019practical}. Standard errors clustered at the district-level are shown between brackets. Significance is indicated by *: p $\leq$ 0.1, **: p $\leq$ 0.05, ***: p $\leq$ 0.01.},
+]                     %% tabularray outer close
+{                     %% tabularray inner open
+colspec={Q[]Q[]Q[]Q[]Q[]Q[]Q[]Q[]},
+column{3-4,6-8}={}{halign=l,},
+row{2}={}{halign=l,},
+cell{1}{1}={}{halign=l,},
+cell{1}{2}={c=3,}{halign=l, halign=c,},
+cell{1}{5}={c=4,}{halign=l, halign=c,},
+cell{3-33}{2}={}{halign=l,},
+cell{3-33}{5}={}{halign=l,},
+cell{3,13,18,27}{1}={c=8,}{halign=l,},
+cell{4-12,14-17,19-26,28-33}{1}={}{halign=l, preto={\hspace{1.5em}},},
+}                     %% tabularray inner close
+\toprule
+& Margin Within 0.2 &  &  & Margin Within 0.05 &  &  &  \\ \cmidrule[lr]{2-4}\cmidrule[lr]{5-8}
+Variable & Mean (Treated) & Mean (Control) & p-val. & Mean (Treated) & Mean (Control) & p-val. & RD Estimate \\ \midrule %% TinyTableHeader
+Personal Characteristics &  &  &  &  &  &  &  \\
+Rec.: Liberal & 0.28 & 0.13 & 0.000*** & 0.32 & 0.24 & 0.040** & 0.225 (0.059) \\
+Rec. Socialist & 0.04 & 0.01 & 0.063* & 0.06 & 0.00 & 0.347 & 0.030 (0.023) \\
+Rec.: Protestant & 0.22 & 0.25 & 0.498 & 0.19 & 0.28 & 0.558 & -0.045 (0.057) \\
+Rec. Catholic & 0.01 & 0.03 & 0.290 & 0.03 & 0.00 & 0.659 & -0.019 (0.018) \\
+Year of Birth Candidate & 1830.02 & 1829.56 & 0.768 & 1822.59 & 1834.92 & 0.066* & -2.243 (1.940) \\
+Provincial Politics Before & 0.34 & 0.31 & 0.678 & 0.19 & 0.36 & 0.449 & -0.002 (0.077) \\
+Local Politics Before & 0.22 & 0.14 & 0.190 & 0.15 & 0.24 & 0.984 & -0.153 (0.077) \\
+Dummy Law Before & 0.45 & 0.47 & 0.723 & 0.38 & 0.48 & 0.555 & 0.125 (0.095) \\
+Dummy Business Before & 0.02 & 0.03 & 0.865 & -0.04 & 0.08 & 0.368 & -0.020 (0.038) \\
+Electoral Characteristics &  &  &  &  &  &  &  \\
+Election Year & 1877.80 & 1877.11 & 0.482 & 1875.62 & 1882.24 & 0.494 & -1.524 (1.173) \\
+Turnout & 0.72 & 0.73 & 0.848 & 0.72 & 0.73 & 0.883 & 0.022 (0.019) \\
+Log (Electoral Threshold) & 7.19 & 7.18 & 0.770 & 7.10 & 7.51 & 0.635 & -0.035 (0.076) \\
+Log(Electorate Size) & 8.25 & 8.23 & 0.551 & 8.17 & 8.56 & 0.630 & -0.060 (0.066) \\
+District Characteristics &  &  &  &  &  &  &  \\
+District Population & 11.62 & 11.67 & 0.401 & 11.61 & 11.85 & 0.382 & -0.082 (0.110) \\
+\% Labor Force Industry District & 0.38 & 0.39 & 0.065* & 0.38 & 0.39 & 0.024** & -0.004 (0.003) \\
+\% Labor Force Agriculture District & 0.13 & 0.13 & 0.689 & 0.13 & 0.10 & 0.511 & 0.002 (0.005) \\
+\% Labor Force Services District & 0.49 & 0.49 & 0.478 & 0.49 & 0.51 & 0.793 & 0.002 (0.005) \\
+\% Paying Wealth Tax District & 7.16 & 7.11 & 0.563 & 7.03 & 7.03 & 0.320 & -0.098 (0.098) \\
+Income Tax Share District & 8.21 & 8.16 & 0.433 & 8.09 & 8.25 & 0.292 & -0.070 (0.083) \\
+\% Catholic District & 0.30 & 0.30 & 0.222 & 0.30 & 0.32 & 0.780 & 0.004 (0.007) \\
+\% Protestant District & 0.63 & 0.65 & 0.024** & 0.65 & 0.63 & 0.391 & -0.007 (0.006) \\
+Birthplace Characteristics &  &  &  &  &  &  &  \\
+\% Labor Force Industry Birth Place & 0.35 & 0.36 & 0.656 & 0.37 & 0.35 & 0.807 & -0.038 (0.022) \\
+\% Labor Force Agriculture Birth Place & 0.09 & 0.05 & 0.047** & 0.14 & 0.04 & 0.085* & 0.024 (0.020) \\
+\% Labor Force Services Birth Place & 0.56 & 0.59 & 0.345 & 0.49 & 0.61 & 0.221 & 0.014 (0.036) \\
+\% Catholic Birth Place & 0.35 & 0.38 & 0.368 & 0.39 & 0.33 & 0.971 & -0.038 (0.045) \\
+\% Protestant Birth Place & 0.62 & 0.60 & 0.473 & 0.59 & 0.65 & 0.947 & 0.031 (0.044) \\
+Distance to The Hague - BP & 71.20 & 72.82 & 0.838 & 61.71 & 82.93 & 0.552 & -32.874 (10.266) \\
+\bottomrule
+\end{talltblr}
+}
+\end{table}

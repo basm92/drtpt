@@ -1,0 +1,38 @@
+\begin{table}
+\centering
+\begin{talltblr}[         %% tabularray outer open
+caption={Heterogeneity by Party\lab{tab:heterogeneity_party_formation}},
+note{}={Dynamic Regression Discontinuity (RD) estimates of the financial returns to serving additional terms in the Lower House. The analysis is split up between observations before and after party formation. The dependent variable is Personal Wealth. 'ITT' (Intent-to-Treat) is the raw RD estimate at the $\tau$-th election. 'ATT' (Average Treatment Effect on the Treated) is the ceteris paribus effect of the $\tau$-th term, correcting for future incumbency advantages (following \citep{cellini2010value}, assuming t*=4). Estimates are from a local linear RD with a fixed bandwidth of 0.10,  conditional on party, decade, and district fixed effects. Standard errors for the ATT are calculated via the delta method. Significance levels: * p $<$ 0.10, ** p $<$ 0.05, *** p $<$ 0.01.},
+]                     %% tabularray outer close
+{                     %% tabularray inner open
+colspec={Q[]Q[]Q[]Q[]Q[]},
+column{2-5}={}{halign=l,},
+row{1}={}{halign=l,},
+cell{2,12}{1}={c=5,}{halign=l,},
+cell{3-11,13-21}{1}={}{halign=l, preto={\hspace{1.5em}},},
+}                     %% tabularray inner close
+\toprule
+Round $\tau$ & 1 & 2 & 3 & 4 \\ \midrule %% TinyTableHeader
+Panel A: Before Party Formation &  &  &  &  \\
+Coefficient (ATT) & 0.491 & -0.244 & 0.058 & -2.395 \\
+SE (ATT) & (0.936) & (1.417) & (1.057) & (1.093) \\
+Coefficient (ITT) & 0.564 & -0.185 & -0.156 & -2.395 \\
+SE (ITT) & (0.926) & (1.414) & (1.052) & (1.093) \\
+Mean DV Treated & 11.817 & 11.207 & 11.494 & 11.793 \\
+Mean DV Control & 11.215 & 10.885 & 11.970 & 13.251 \\
+Effective N (Treated) & 28 & 25 & 17 & 14 \\
+Effective N (Control) & 59 & 21 & 15 & 12 \\
+Bandwidth & 0.100 & 0.100 & 0.100 & 0.100 \\
+Panel B: After Party Formation &  &  &  &  \\
+Coefficient (ATT) & -0.891 & 2.632*** & 0.528 & 0.320 \\
+SE (ATT) & (0.820) & (0.918) & (1.010) & (0.989) \\
+Coefficient (ITT) & -0.536 & 2.697 & 0.581 & 0.320 \\
+SE (ITT) & (0.793) & (0.901) & (0.997) & (0.989) \\
+Mean DV Treated & 11.903 & 12.317 & 12.437 & 12.446 \\
+Mean DV Control & 11.959 & 10.691 & 11.781 & 11.765 \\
+Effective N (Treated) & 40 & 34 & 14 & 15 \\
+Effective N (Control) & 36 & 17 & 18 & 14 \\
+Bandwidth & 0.100 & 0.100 & 0.100 & 0.100 \\
+\bottomrule
+\end{talltblr}
+\end{table}

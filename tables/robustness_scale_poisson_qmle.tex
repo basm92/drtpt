@@ -1,0 +1,25 @@
+\begin{table}
+\centering
+\resizebox{0.75\linewidth}{!}{
+\begin{talltblr}[         %% tabularray outer open
+caption={Estimates of the Total Returns to Politics (QMLE) \label{tab:robustness_scale_poisson_qmle}},
+note{}={* p < 0.1, ** p < 0.05, *** p < 0.01},
+note{ }={Poisson Quasi-Maximum Likelihood estimates of the financial returns to serving additional terms in the Lower House. The dependent variable is log(1 + net wealth). The estimates are derived using the equation $\text{Personal Wealth}_i = \alpha_0 + \alpha_1 \text{Margin}_i + \alpha_2 \text{Margin}_i \times \text{Winner}_i + \delta \text{Winner}_i + \epsilon_{i}$ using weights inversely proportional to the distance from zero. Standard errors are clustered at the politician-level. Models show the estimate of returns to each subsequent period of tenure (referred to as Round) for a subsample of candidates at their first try. The estimates are conditional on party and district fixed effects. Significance levels: * p $<$ 0.10, ** p $<$ 0.05, *** p $<$ 0.01.},
+]                     %% tabularray outer close
+{                     %% tabularray inner open
+colspec={Q[]Q[]Q[]Q[]Q[]Q[]},
+column{2-6}={}{halign=c,},
+column{1}={}{halign=l,},
+hline{4}={1-6}{solid, black, 0.05em},
+}                     %% tabularray inner close
+\toprule
+Round $\tau$: & 1 & 2 & 3 & 4 & 5 \\ \midrule %% TinyTableHeader
+Coefficient (ITT) & 0.079** & 0.178** & -0.019 & -0.019 & 0.027 \\
+& (0.034) & (0.081) & (0.023) & (0.031) & (0.039) \\
+Num.Obs. & 502 & 266 & 187 & 146 & 104 \\
+District FE & Yes & Yes & Yes & Yes & Yes \\
+Party FE & Yes & Yes & Yes & Yes & Yes \\
+\bottomrule
+\end{talltblr}
+}
+\end{table}

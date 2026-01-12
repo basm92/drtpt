@@ -1,0 +1,65 @@
+\begin{table}
+\centering
+\resizebox{\ifdim\width>\linewidth 0.7\linewidth\else\width\fi}{!}{
+\begin{talltblr}[         %% tabularray outer open
+caption={Descriptive Statistics\label{tab:descriptive_statistics}},
+note{}={This table shows descriptive statistics for all observations. Panel A are party dummies. In panel B, I show newspaper recommendations for each major political faction. Panel C shows candidate-election characteristics, candidate age, year of election, number of tries of candidate until this election,a Herfindahl-Hirschmann index of competitiveness, electoral threshold, size of the electoral, turnout and past turnout. Panels D and E contain district and birthplace characteristics. Panel F shows various dependent variables used in this study.},
+]                     %% tabularray outer close
+{                     %% tabularray inner open
+colspec={Q[]Q[]Q[]Q[]Q[]Q[]},
+column{2-6}={}{halign=r,},
+cell{1}{1}={}{halign=l,},
+cell{2,7,12,21,31,38}{1}={c=6,}{halign=l,},
+cell{3-6,8-11,13-20,22-30,32-37,39-46}{1}={}{halign=l, preto={\hspace{1.5em}},},
+}                     %% tabularray inner close
+\toprule
+& Mean & SD & Min & Max & N \\ \midrule %% TinyTableHeader
+Panel A: Party Affiliation &  &  &  &  &  \\
+Party: Catholic & 0.11 & 0.31 & 0.00 & 1.00 & 4899 \\
+Party: Protestant & 0.32 & 0.47 & 0.00 & 1.00 & 4899 \\
+Party: Liberal & 0.45 & 0.50 & 0.00 & 1.00 & 4899 \\
+Party: Socialist & 0.06 & 0.24 & 0.00 & 1.00 & 4899 \\
+Panel B: Newspaper Recommendations &  &  &  &  &  \\
+Rec.: Protestant & 0.15 & 0.36 & 0.00 & 1.00 & 4899 \\
+Rec.: Liberal & 0.20 & 0.40 & 0.00 & 1.00 & 4899 \\
+Rec.: Socialist & 0.06 & 0.23 & 0.00 & 1.00 & 4899 \\
+Rec.: Catholic & 0.05 & 0.22 & 0.00 & 1.00 & 4899 \\
+Panel C: Candidate-Election Characteristics &  &  &  &  &  \\
+Age at Election & 49.47 & 10.05 & 21.00 & 83.00 & 4899 \\
+Year of Election & 1879.54 & 19.42 & 1848.00 & 1918.00 & 4899 \\
+Number of Tries Until Election & 5.82 & 9.59 & 0.00 & 97.00 & 4899 \\
+Election HHI & 0.46 & 0.19 & 0.05 & 1.00 & 4899 \\
+Electoral Threshold & 7.00 & 0.72 & 4.91 & 9.06 & 4899 \\
+Electorate Size & 8.16 & 0.65 & 5.83 & 10.22 & 4899 \\
+Turnout (\% of Electorate) & 0.66 & 0.17 & 0.16 & 0.98 & 4899 \\
+Turnout Previous Election & 0.65 & 0.18 & 0.16 & 0.97 & 3933 \\
+Panel D: District Characteristics &  &  &  &  &  \\
+Log Population District & 11.36 & 1.21 & 0.00 & 13.38 & 4899 \\
+Share Protestant District & 0.60 & 0.24 & 0.00 & 0.97 & 4861 \\
+Share Catholic District & 0.34 & 0.26 & 0.00 & 1.00 & 4861 \\
+Labor Force Share Agriculture District & 0.17 & 0.12 & 0.00 & 0.43 & 4764 \\
+Labor Force Share Industry District & 0.42 & 0.09 & 0.27 & 0.68 & 4764 \\
+Labor Force Share Services District & 0.42 & 0.18 & 0.08 & 0.72 & 4764 \\
+Wealth Tax Revenue & 3785.28 & 3407.46 & 0.00 & 13406.00 & 4899 \\
+District Paying Income Tax & 6740.25 & 5923.28 & 0.00 & 26840.00 & 4899 \\
+Distance to The Hague - District & 87.34 & 57.70 & 0.00 & 216.12 & 4898 \\
+Panel E: Birthplace Characteristics &  &  &  &  &  \\
+Labor Force Share Agriculture Birthplace & 0.08 & 0.11 & 0.00 & 0.44 & 2948 \\
+Labor Force Share Industry Birthplace & 0.36 & 0.09 & 0.26 & 0.73 & 2948 \\
+Labor Force Share Services Birthplace & 0.56 & 0.18 & 0.06 & 0.72 & 2948 \\
+Share Protestant Birthplace & 0.58 & 0.26 & 0.00 & 1.00 & 3682 \\
+Share Catholic Birthplace & 0.40 & 0.27 & 0.00 & 1.00 & 3682 \\
+Distance to The Hague - Birthplace & 78.60 & 55.36 & 0.00 & 218.85 & 4048 \\
+Panel F: Dependent Variables &  &  &  &  &  \\
+Lifespan & 22.13 & 12.52 & 0.02 & 59.68 & 4899 \\
+Net Wealth (Deflated, Log) & 10.78 & 3.18 & 0.00 & 15.09 & 2942 \\
+Career: Politics & 0.43 & 0.50 & 0.00 & 1.00 & 4899 \\
+Career: Nat. Politics & 0.28 & 0.45 & 0.00 & 1.00 & 4899 \\
+Career: Prov. Politics & 0.17 & 0.38 & 0.00 & 1.00 & 4899 \\
+Career: Municipal Politics & 0.09 & 0.28 & 0.00 & 1.00 & 4899 \\
+Career: Non-Politics & 0.08 & 0.27 & 0.00 & 1.00 & 4899 \\
+Career: Law & 0.07 & 0.26 & 0.00 & 1.00 & 4899 \\
+\bottomrule
+\end{talltblr}
+}
+\end{table}

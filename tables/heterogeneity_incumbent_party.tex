@@ -1,0 +1,56 @@
+\begin{table}
+\centering
+\resizebox{\ifdim\width>\linewidth 0.8\linewidth\else\width\fi}{!}{
+\begin{talltblr}[         %% tabularray outer open
+caption={Dynamic Results: Heterogeneity according to Party Incumbency\label{tab:heterogeneity_incumbent_party}},
+note{}={Dynamic Regression Discontinuity (RD) estimates of winning an election for the $\tau$-th term on several career path outcomes. Dependent Variables: Personal Wealth (Panel A), Entry in All Other Politics except the Lower House (Panel B), Entry in National Politics (Panel C), Entry in Provincial Politics (Panel D), Entry in Municipal Politics (Panel E), and Entry in Business, Entrepreneurship \& Law (Panel F). 'ITT' is the raw RD estimate; 'ATT' is the ceteris paribus effect of the $\tau$-th term, correcting for future incumbency effects. Estimates are from a local linear RD (bandwidth = 0.10) with party and district fixed effects. 'Effective N' is the sample size within the bandwidth. Standard errors for ATT are calculated via the delta method. Significance levels: * p $<$ 0.10, ** p $<$ 0.05, *** p $<$ 0.01.},
+]                     %% tabularray outer close
+{                     %% tabularray inner open
+colspec={Q[]Q[]Q[]Q[]Q[]Q[]Q[]Q[]Q[]},
+column{3-5,7-9}={}{halign=l,},
+row{2}={}{halign=l,},
+cell{1}{1}={}{halign=l,},
+cell{1}{2}={c=4,}{halign=l, halign=c,},
+cell{1}{6}={c=4,}{halign=l, halign=c,},
+cell{3-32}{2}={}{halign=l,},
+cell{3-32}{6}={}{halign=l,},
+cell{3,8,13,18,23,28}{1}={c=9,}{halign=l,},
+cell{4-7,9-12,14-17,19-22,24-27,29-32}{1}={}{halign=l, preto={\hspace{1.5em}},},
+}                     %% tabularray inner close
+\toprule
+& Elected when Party Opposition &  &  &  & Elected when Party Incumbent &  &  &  \\ \cmidrule[lr]{2-5}\cmidrule[lr]{6-9}
+Round $\tau$: & 1 & 2 & 3 & 4 & 1  & 2  & 3  & 4  \\ \midrule %% TinyTableHeader
+Panel A: Personal Wealth &  &  &  &  &  &  &  &  \\
+Coefficient (ATT) & -0.682 & 1.871 & -0.588 & -0.718 & -0.221 & 1.754*** & 1.152 & -1.657 \\
+SE (ATT) & (0.993) & (2.846) & (0.729) & (0.946) & (1.221) & (0.638) & (1.070) & (1.442) \\
+Effective N (Treated) & 32 & 34 & 19 & 18 & 36 & 25 & 12 & 11 \\
+Effective N (Control) & 96 & 15 & 12 & 13 & 21 & 23 & 21 & 13 \\
+Panel B: All Other Politics &  &  &  &  &  &  &  &  \\
+Coefficient (ATT) & 0.013 & -0.029 & 0.573 & -0.090 & -0.380 & 0.100 & 0.753* & -1.181 \\
+SE (ATT) & (0.303) & (0.593) & (0.472) & (0.655) & (0.350) & (0.390) & (0.428) & (0.481) \\
+Effective N (Treated) & 32 & 34 & 19 & 18 & 36 & 25 & 12 & 11 \\
+Effective N (Control) & 96 & 15 & 12 & 13 & 21 & 23 & 21 & 13 \\
+Panel C: National Politics &  &  &  &  &  &  &  &  \\
+Coefficient (ATT) & 0.057 & -0.065 & 0.109 & 0.114 & -0.555** & 0.248 & 0.589 & -0.748 \\
+SE (ATT) & (0.159) & (0.287) & (0.311) & (0.390) & (0.268) & (0.373) & (0.406) & (0.700) \\
+Effective N (Treated) & 32 & 34 & 19 & 18 & 36 & 25 & 12 & 11 \\
+Effective N (Control) & 96 & 15 & 12 & 13 & 21 & 23 & 21 & 13 \\
+Panel D: Provincial Politics &  &  &  &  &  &  &  &  \\
+Coefficient (ATT) & -0.239 & -0.310 & 0.851** & -0.402 & 0.024 & -0.647** & 1.198** & 0.735 \\
+SE (ATT) & (0.316) & (0.652) & (0.362) & (0.329) & (0.254) & (0.281) & (0.464) & (0.667) \\
+Effective N (Treated) & 32 & 34 & 19 & 18 & 36 & 25 & 12 & 11 \\
+Effective N (Control) & 96 & 15 & 12 & 13 & 21 & 23 & 21 & 13 \\
+Panel E: Municipal Politics &  &  &  &  &  &  &  &  \\
+Coefficient (ATT) & -0.027 & -0.315 & 0.455* & 0.279 & -0.044 & 0.313 & -0.196 & -0.384 \\
+SE (ATT) & (0.223) & (0.537) & (0.252) & (0.426) & (0.292) & (0.195) & (0.362) & (0.670) \\
+Effective N (Treated) & 32 & 34 & 19 & 18 & 36 & 25 & 12 & 11 \\
+Effective N (Control) & 96 & 15 & 12 & 13 & 21 & 23 & 21 & 13 \\
+Panel F: Business, Law, Entrepreneurship &  &  &  &  &  &  &  &  \\
+Coefficient (ATT) & 0.275 & -0.094 & 0.311 & 0.718*** & -0.004 & 0.033 & 0.130 & 0.393 \\
+SE (ATT) & (0.247) & (0.372) & (0.264) & (0.322) & (0.279) & (0.266) & (0.365) & (0.731) \\
+Effective N (Treated) & 32 & 34 & 19 & 18 & 36 & 25 & 12 & 11 \\
+Effective N (Control) & 96 & 15 & 12 & 13 & 21 & 23 & 21 & 13 \\
+\bottomrule
+\end{talltblr}
+}
+\end{table}

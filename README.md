@@ -75,4 +75,8 @@ recommended_next_election | 1 if candidate is recommended by any newspaper next 
 
 ## R Version details
 
-R Version, systems and package details used in this paper: available in `system_details/system_details.pdf`. 
+R Version, systems and package details used in this paper: available in `system_details/system_details.pdf`.
+
+## License
+
+Except where otherwise noted, the original material in this replication package is licensed under the [Creative Commons Attribution 4.0 International License](LICENSE). Third-party material remains subject to its original terms.
